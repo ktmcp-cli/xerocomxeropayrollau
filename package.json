@@ -1,0 +1,31 @@
+{
+  "name": "@ktmcp-cli/xerocomxeropayrollau",
+  "version": "1.0.0",
+  "description": "Production-ready CLI for Xero Payroll AU API - employees, pay runs, timesheets",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "xerocomxeropayrollau": "bin/xerocomxeropayrollau.js"
+  },
+  "keywords": ["xero", "payroll", "australia", "hr", "cli", "api", "ktmcp"],
+  "author": "KTMCP",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0",
+    "axios": "^1.6.7",
+    "chalk": "^5.3.0",
+    "ora": "^8.0.1",
+    "conf": "^12.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ktmcp-cli/xerocomxeropayrollau.git"
+  },
+  "homepage": "https://killthemcp.com/xerocomxeropayrollau-cli",
+  "bugs": {
+    "url": "https://github.com/ktmcp-cli/xerocomxeropayrollau/issues"
+  }
+}
